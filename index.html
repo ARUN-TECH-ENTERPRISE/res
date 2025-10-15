@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TasteBuds Restaurant Menu</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      color: #333;
+      background: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1600&q=80') no-repeat center center fixed;
+      background-size: cover;
+    }
+
+    /* Overlay effect for readability */
+    .overlay {
+      background-color: rgba(255, 255, 255, 0.9);
+      padding: 0;
+      margin: 0;
+    }
+
+    header {
+      background-color: rgba(211, 84, 0, 0.9);
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+      border-bottom: 5px solid #f39c12;
+    }
+
+    nav {
+      background-color: rgba(243, 156, 18, 0.9);
+      display: flex;
+      justify-content: center;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 20px;
+      text-align: center;
+    }
+
+    h2 {
+      border-bottom: 3px solid #d35400;
+      display: inline-block;
+      padding-bottom: 5px;
+      background: rgba(255, 255, 255, 0.8);
+      border-radius: 5px;
+      padding: 8px 12px;
+    }
+
+    table {
+      margin: 20px auto;
+      border-collapse: collapse;
+      width: 85%;
+      background: rgba(255, 255, 255, 0.8);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 10px;
+      text-align: center;
+    }
+
+    th {
+      background-color: #f39c12;
+      color: white;
+    }
+
+    img {
+      width: 140px;
+      height: 100px;
+      border-radius: 10px;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    img:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      background-color: rgba(211, 84, 0, 0.9);
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+
+    footer a {
+      color: #ffeaa7;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+<div class="overlay">
+  <header>
+    <h1>🍴 Riverleaf Restaurant 🍴</h1>
+    <p>Delicious food made with love ❤️!</p>
+  </header>
+
+  <nav>
+    <a href="#starters">Starters</a>
+    <a href="#main">Main Course</a>
+    <a href="#desserts">Desserts</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Starters -->
+  <section id="starters">
+    <h2>Starters</h2>
+    <table>
+      <tr>
+        <th>Dish</th>
+        <th>Image</th>
+        <th>Price</th>
+      </tr>
+      <tr>
+        <td>Veg Spring Rolls</td>
+        <td><img src="https://upload.wikimedia.org/wikipedia/commons/8/89/Spring_rolls.jpg" alt="Spring Rolls"></td>
+        <td>₹120</td>
+      </tr>
+      <tr>
+        <td>Paneer Tikka</td>
+        <td><img src="https://upload.wikimedia.org/wikipedia/commons/a/a3/Paneer_Tikka_1.jpg" alt="Paneer Tikka"></td>
+        <td>₹180</td>
+      </tr>
+      <tr>
+        <td>Chicken 65</td>
+        <td><img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Chicken_65.jpg" alt="Chicken 65"></td>
+        <td>₹200</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- Main Course -->
+  <section id="main">
+    <h2>Main Course</h2>
+    <table>
+      <tr>
+        <th>Dish</th>
+        <th>Image</th>
+        <th>Price</th>
+      </tr>
+      <tr>
+        <td>Butter Chicken</td>
+        <td><img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/Butter_chicken.jpg" alt="Butter Chicken"></td>
+        <td>₹280</td>
+      </tr>
+      <tr>
+        <td>Paneer Butter Masala</td>
+        <td><img src="https://upload.wikimedia.org/wikipedia/commons/f/f7/Paneer_Butter_Masala_and_Naan.jpg" alt="Paneer Butter Masala"></td>
+        <td>₹250</td>
+      </tr>
+      <tr>
+        <td>Veg Biryani</td>
+        <td><img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Veg_Biryani.jpg" alt="Veg Biryani"></td>
+        <td>₹200</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- Desserts -->
+  <section id="desserts">
+    <h2>Desserts & Ice Creams 🍨</h2>
+    <table>
+      <tr>
+        <th>Dish</th>
+        <th>Image</th>
+        <th>Price</th>
+      </tr>
+      <tr>
+        <td>Gulab Jamun</td>
+        <td><img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Gulab_Jamun_%28homemade%29.jpg" alt="Gulab Jamun"></td>
+        <td>₹100</td>
+      </tr>
+      <tr>
+        <td>Chocolate Cake</td>
+        <td><img src="https://upload.wikimedia.org/wikipedia/commons/a/a4/Chocolate_Cake_Slice.jpg" alt="Chocolate Cake"></td>
+        <td>₹150</td>
+      </tr>
+      <tr>
+        <td>Strawberry Ice Cream</td>
+        <td><img src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Strawberry_ice_cream_sundae_2.jpg" alt="Strawberry Ice Cream"></td>
+        <td>₹130</td>
+      </tr>
+      <tr>
+        <td>Vanilla Ice Cream</td>
+        <td><img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Vanilla_Ice_Cream_cone.jpg" alt="Vanilla Ice Cream"></td>
+        <td>₹120</td>
+      </tr>
+      <tr>
+        <td>Chocolate Sundae</td>
+        <td><img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Chocolate_Sundae.jpg" alt="Chocolate Sundae"></td>
+        <td>₹160</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Location: 123 food street, Coimbatore, India</p>
+    <p>📞 Phone: +91 90928 92880</p>
+    <p>✉️ Email: <a href="mailto:riverleafrestaurant@gmail.com">riverleafrestaurant@gmail.com</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Riverleaf Restaurant | Thank you visit again </p>
+  </footer>
+</div>
+</body>
+</html>
